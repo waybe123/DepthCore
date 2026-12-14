@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-label="DepthCore Logo">
+  <defs>
+    <linearGradient id="dc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="100%" stop-color="#1c2541" />
+    </linearGradient>
+    <linearGradient id="dc-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="50%" stop-color="#00bbf9" />
+      <stop offset="100%" stop-color="#8338ec" />
+    </linearGradient>
+    <linearGradient id="dc-depth" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a86ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="160" rx="18" fill="url(#dc-bg)" />
+  <!-- Geometric 3D Depth Frustum Icon -->
+  <g transform="translate(34, 24)">
+    <polygon points="56,12 104,38 56,64 8,38" fill="none" stroke="url(#dc-prism)" stroke-width="3.2" stroke-linejoin="round" />
+    <polygon points="56,42 104,68 56,94 8,68" fill="url(#dc-depth)" stroke="#00bbf9" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon points="56,72 104,98 56,112 8,98" fill="none" stroke="#8338ec" stroke-width="2.4" stroke-linejoin="round" opacity="0.85" />
+    <line x1="8" y1="38" x2="8" y2="98" stroke="#00f5d4" stroke-width="2.2" opacity="0.85" />
+    <line x1="104" y1="38" x2="104" y2="98" stroke="#00bbf9" stroke-width="2.2" opacity="0.85" />
+    <line x1="56" y1="12" x2="56" y2="112" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.55" />
+    <circle cx="56" cy="64" r="4.5" fill="#00f5d4" />
+  </g>
+  <!-- Title & Subtitle -->
+  <text x="166" y="76" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="700" letter-spacing="1.5" fill="#f8fafc">
+    Depth<tspan fill="#00f5d4">Core</tspan>
+  </text>
+  <text x="168" y="106" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.6" fill="#94a3b8">
+    MONOCULAR DEPTH ESTIMATION · CAMERA GEOMETRY · 3D POINT CLOUDS
+  </text>
+  <rect x="168" y="120" width="96" height="3" rx="1.5" fill="url(#dc-prism)" />
+</svg>

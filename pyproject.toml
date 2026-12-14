@@ -1,0 +1,107 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "depthcore"
+version = "1.0.0"
+description = "A monocular depth estimation and 3D vision toolkit featuring neural depth prediction, camera geometry, RGB-D point cloud generation, temporal depth processing, and reproducible benchmarks."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10,<3.13"
+authors = [
+  { name = "waybe123" },
+]
+keywords = [
+  "computer-vision",
+  "depth-estimation",
+  "monocular-depth",
+  "point-cloud",
+  "camera-geometry",
+  "3d-reconstruction",
+  "pytorch",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+  "av>=12.0.0",
+  "huggingface-hub>=0.24.0",
+  "matplotlib>=3.8.0",
+  "numpy>=1.26.0",
+  "opencv-python-headless>=4.9.0",
+  "pillow>=10.2.0",
+  "psutil>=5.9.0",
+  "safetensors>=0.4.3",
+  "scipy>=1.11.0",
+  "torch>=2.2.0",
+  "transformers>=4.45.0",
+]
+
+[project.optional-dependencies]
+open3d = ["open3d>=0.18.0"]
+onnx = ["onnxruntime>=1.17.0"]
+dev = [
+  "build>=1.2.0",
+  "pytest>=8.0.0",
+  "pytest-cov>=5.0.0",
+  "ruff>=0.6.0",
+]
+all = [
+  "depthcore[dev,onnx,open3d]",
+]
+
+[project.scripts]
+depthcore = "depthcore.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/waybe123/DepthCore"
+Repository = "https://github.com/waybe123/DepthCore"
+Issues = "https://github.com/waybe123/DepthCore/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/depthcore"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/examples",
+  "/benchmarks",
+  "/docs",
+  "/README.md",
+  "/CHANGELOG.md",
+  "/LICENSE",
+  "/SECURITY.md",
+  "/CONTRIBUTING.md",
+  "/pyproject.toml",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "slow: marks tests that run full model downloads or heavy inference",
+  "gpu: marks tests requiring CUDA GPU",
+]

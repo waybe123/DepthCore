@@ -1,0 +1,432 @@
+{
+  "hardware": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "architecture": "AMD64",
+    "python_version": "3.12.9",
+    "cpu_name": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_physical_cores": 14,
+    "cpu_logical_cores": 20,
+    "ram_total_gb": 15.711,
+    "ram_available_gb": 5.068,
+    "torch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "vram_total_gb": 6.0,
+    "vram_free_gb": 4.951,
+    "fp16_supported": true,
+    "bf16_supported": true
+  },
+  "benchmarks": [
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cpu",
+      "precision": "fp32",
+      "resolution": 256,
+      "load_time_ms": 557.52,
+      "p50_latency_ms": 241.85,
+      "p95_latency_ms": 251.91,
+      "images_per_sec": 4.11,
+      "peak_ram_mb": 2053.77,
+      "peak_vram_mb": 0.0,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 54.69,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cpu",
+      "precision": "fp32",
+      "resolution": 384,
+      "load_time_ms": 557.52,
+      "p50_latency_ms": 482.35,
+      "p95_latency_ms": 491.34,
+      "images_per_sec": 2.08,
+      "peak_ram_mb": 2142.86,
+      "peak_vram_mb": 0.0,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 49.57,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cpu",
+      "precision": "fp32",
+      "resolution": 518,
+      "load_time_ms": 557.52,
+      "p50_latency_ms": 1004.19,
+      "p95_latency_ms": 1024.57,
+      "images_per_sec": 1.0,
+      "peak_ram_mb": 2255.03,
+      "peak_vram_mb": 0.0,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 53.7,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "resolution": 256,
+      "load_time_ms": 671.26,
+      "p50_latency_ms": 100.69,
+      "p95_latency_ms": 202.18,
+      "images_per_sec": 8.0,
+      "peak_ram_mb": 2250.74,
+      "peak_vram_mb": 152.83,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 51.29,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "resolution": 384,
+      "load_time_ms": 671.26,
+      "p50_latency_ms": 105.77,
+      "p95_latency_ms": 111.09,
+      "images_per_sec": 9.45,
+      "peak_ram_mb": 2251.34,
+      "peak_vram_mb": 210.63,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 53.13,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "resolution": 518,
+      "load_time_ms": 671.26,
+      "p50_latency_ms": 129.97,
+      "p95_latency_ms": 132.43,
+      "images_per_sec": 7.69,
+      "peak_ram_mb": 2252.7,
+      "peak_vram_mb": 302.92,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 49.65,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "resolution": 256,
+      "load_time_ms": 477.13,
+      "p50_latency_ms": 110.83,
+      "p95_latency_ms": 116.71,
+      "images_per_sec": 9.22,
+      "peak_ram_mb": 2364.48,
+      "peak_vram_mb": 159.56,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 52.92,
+      "fp16_mae_vs_fp32": 0.0001
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "resolution": 384,
+      "load_time_ms": 477.13,
+      "p50_latency_ms": 109.52,
+      "p95_latency_ms": 112.1,
+      "images_per_sec": 9.22,
+      "peak_ram_mb": 2413.12,
+      "peak_vram_mb": 225.57,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 54.24,
+      "fp16_mae_vs_fp32": 8.3e-05
+    },
+    {
+      "model_id": "depth-anything-v2-small",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "resolution": 518,
+      "load_time_ms": 477.13,
+      "p50_latency_ms": 124.2,
+      "p95_latency_ms": 127.46,
+      "images_per_sec": 8.15,
+      "peak_ram_mb": 2429.84,
+      "peak_vram_mb": 331.9,
+      "model_size_mb": 94.58,
+      "pointcloud_ms": 56.77,
+      "fp16_mae_vs_fp32": 8.7e-05
+    },
+    {
+      "model_id": "midas-dpt-swinv2-tiny",
+      "device": "cpu",
+      "precision": "fp32",
+      "resolution": 256,
+      "load_time_ms": 563.76,
+      "p50_latency_ms": 359.25,
+      "p95_latency_ms": 363.69,
+      "images_per_sec": 2.81,
+      "peak_ram_mb": 2322.2,
+      "peak_vram_mb": 0.0,
+      "model_size_mb": 156.17,
+      "pointcloud_ms": 50.09,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "midas-dpt-swinv2-tiny",
+      "device": "cuda:0",
+      "precision": "fp32",
+      "resolution": 256,
+      "load_time_ms": 717.58,
+      "p50_latency_ms": 121.33,
+      "p95_latency_ms": 128.18,
+      "images_per_sec": 8.5,
+      "peak_ram_mb": 2172.77,
+      "peak_vram_mb": 270.33,
+      "model_size_mb": 156.17,
+      "pointcloud_ms": 46.75,
+      "fp16_mae_vs_fp32": null
+    },
+    {
+      "model_id": "midas-dpt-swinv2-tiny",
+      "device": "cuda:0",
+      "precision": "fp16",
+      "resolution": 256,
+      "load_time_ms": 633.08,
+      "p50_latency_ms": 135.66,
+      "p95_latency_ms": 136.18,
+      "images_per_sec": 7.45,
+      "peak_ram_mb": 2205.48,
+      "peak_vram_mb": 240.56,
+      "model_size_mb": 156.17,
+      "pointcloud_ms": 49.33,
+      "fp16_mae_vs_fp32": 0.000179
+    }
+  ],
+  "summary": {
+    "synthetic_geometry": [
+      {
+        "name": "constant_depth_plane",
+        "passed": true,
+        "max_error": 0.0,
+        "mean_error": 0.0,
+        "point_count": 19200,
+        "notes": "Constant Z=2.5m plane back-projection error."
+      },
+      {
+        "name": "known_intrinsics_projection_roundtrip",
+        "passed": true,
+        "max_error": 1.4210854715202004e-14,
+        "mean_error": 6.394884621840901e-16,
+        "point_count": 200,
+        "notes": "Exact pinhole projection and back-projection consistency."
+      },
+      {
+        "name": "depth_discontinuity_detection",
+        "passed": true,
+        "max_error": 0.0,
+        "mean_error": 0.0,
+        "point_count": 240,
+        "notes": "Step-edge discontinuity detection at x=W/2."
+      },
+      {
+        "name": "invalid_depth_filtering",
+        "passed": true,
+        "max_error": 0.0,
+        "mean_error": 0.0,
+        "point_count": 8000,
+        "notes": "Filters NaN, Inf, zero, and negative depths prior to 3D reconstruction."
+      }
+    ],
+    "nyu_depth_v2_accuracy": {
+      "depth-anything-v2-small (raw, aligned)": {
+        "abs_rel": 0.0904,
+        "sq_rel": 0.0603,
+        "rmse": 0.438,
+        "rmse_log": 0.1434,
+        "silog": 14.2402,
+        "delta1": 0.9172,
+        "delta2": 0.9818,
+        "delta3": 0.9916,
+        "spearman_rho": 0.9091,
+        "num_images": 25,
+        "alignment_method": "least_squares_disparity"
+      },
+      "depth-anything-v2-small (edge_aware refined, aligned)": {
+        "abs_rel": 0.0901,
+        "sq_rel": 0.0598,
+        "rmse": 0.4364,
+        "rmse_log": 0.143,
+        "silog": 14.201,
+        "delta1": 0.9175,
+        "delta2": 0.9819,
+        "delta3": 0.9916,
+        "spearman_rho": 0.9098,
+        "num_images": 25,
+        "alignment_method": "least_squares_disparity"
+      },
+      "midas-dpt-swinv2-tiny (raw, aligned)": {
+        "abs_rel": 0.0839,
+        "sq_rel": 0.0539,
+        "rmse": 0.4032,
+        "rmse_log": 0.1212,
+        "silog": 12.055,
+        "delta1": 0.9257,
+        "delta2": 0.9857,
+        "delta3": 0.9942,
+        "spearman_rho": 0.906,
+        "num_images": 25,
+        "alignment_method": "least_squares_disparity"
+      },
+      "depth-anything-v2-metric-indoor-small (unaligned metric)": {
+        "abs_rel": 0.2774,
+        "sq_rel": 0.2919,
+        "rmse": 0.8381,
+        "rmse_log": 0.276,
+        "silog": 16.2848,
+        "delta1": 0.4947,
+        "delta2": 0.9182,
+        "delta3": 0.978,
+        "spearman_rho": 0.8782,
+        "num_images": 25,
+        "alignment_method": "none"
+      },
+      "depth-anything-v2-metric-indoor-small (scale_shift aligned)": {
+        "abs_rel": 0.0963,
+        "sq_rel": 0.0603,
+        "rmse": 0.3966,
+        "rmse_log": 0.1418,
+        "silog": 14.1153,
+        "delta1": 0.8956,
+        "delta2": 0.9777,
+        "delta3": 0.9933,
+        "spearman_rho": 0.8782,
+        "num_images": 25,
+        "alignment_method": "least_squares_scale_shift"
+      }
+    },
+    "video_temporal_evaluation": {
+      "ferris_wheel.mp4": {
+        "frames_tested": 24,
+        "resolution_hw": [
+          1080,
+          1920
+        ],
+        "streaming_summary": {
+          "input_path": "benchmarks\\cache\\media\\ferris_wheel.mp4",
+          "output_video_path": "benchmarks\\cache\\ferris_wheel_depth_preview.mp4",
+          "output_depth_dir": null,
+          "model_id": "depth-anything-v2-small",
+          "device": "cuda:0",
+          "temporal_method": "scale_align",
+          "frames_decoded": 25,
+          "frames_processed": 24,
+          "scene_resets": 0,
+          "cancelled": false,
+          "source_fps": 23.88,
+          "processing_fps": 2.401,
+          "total_time_s": 9.996,
+          "mean_frame_latency_ms": 244.713,
+          "frame_to_frame_variation": 0.035507,
+          "temporal_flicker_index": 0.004677,
+          "warnings": [
+            "Temporal filtering (scale_align) reduces flicker but is not a video-trained depth model and may introduce motion lag or ghosting."
+          ]
+        },
+        "temporal_comparison": {
+          "none": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.044139,
+            "motion_aligned_consistency": 0.023062,
+            "temporal_flicker_index": 0.005454,
+            "effective_fps": 8.69,
+            "filter_overhead_ms_per_frame": 6.741
+          },
+          "ema": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.034406,
+            "motion_aligned_consistency": 0.017695,
+            "temporal_flicker_index": 0.003425,
+            "effective_fps": 7.56,
+            "filter_overhead_ms_per_frame": 24.01
+          },
+          "scale_align": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.035507,
+            "motion_aligned_consistency": 0.018432,
+            "temporal_flicker_index": 0.004677,
+            "effective_fps": 5.18,
+            "filter_overhead_ms_per_frame": 84.712
+          },
+          "optical_flow": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.039741,
+            "motion_aligned_consistency": 0.015,
+            "temporal_flicker_index": 0.003767,
+            "effective_fps": 1.54,
+            "filter_overhead_ms_per_frame": 540.535
+          }
+        }
+      },
+      "basketball.mp4": {
+        "frames_tested": 24,
+        "resolution_hw": [
+          4096,
+          2160
+        ],
+        "streaming_summary": {
+          "input_path": "benchmarks\\cache\\media\\basketball.mp4",
+          "output_video_path": "benchmarks\\cache\\basketball_depth_preview.mp4",
+          "output_depth_dir": null,
+          "model_id": "depth-anything-v2-small",
+          "device": "cuda:0",
+          "temporal_method": "scale_align",
+          "frames_decoded": 25,
+          "frames_processed": 24,
+          "scene_resets": 0,
+          "cancelled": false,
+          "source_fps": 25.0,
+          "processing_fps": 0.725,
+          "total_time_s": 33.094,
+          "mean_frame_latency_ms": 660.327,
+          "frame_to_frame_variation": 0.02777,
+          "temporal_flicker_index": 0.00508,
+          "warnings": [
+            "Temporal filtering (scale_align) reduces flicker but is not a video-trained depth model and may introduce motion lag or ghosting."
+          ]
+        },
+        "temporal_comparison": {
+          "none": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.03922,
+            "motion_aligned_consistency": 0.02859,
+            "temporal_flicker_index": 0.008432,
+            "effective_fps": 3.16,
+            "filter_overhead_ms_per_frame": 23.966
+          },
+          "ema": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.027379,
+            "motion_aligned_consistency": 0.021944,
+            "temporal_flicker_index": 0.004702,
+            "effective_fps": 2.53,
+            "filter_overhead_ms_per_frame": 102.294
+          },
+          "scale_align": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.02777,
+            "motion_aligned_consistency": 0.022154,
+            "temporal_flicker_index": 0.00508,
+            "effective_fps": 1.61,
+            "filter_overhead_ms_per_frame": 326.798
+          },
+          "optical_flow": {
+            "frame_count": 24,
+            "frame_to_frame_variation": 0.033359,
+            "motion_aligned_consistency": 0.021185,
+            "temporal_flicker_index": 0.0052,
+            "effective_fps": 0.41,
+            "filter_overhead_ms_per_frame": 2147.449
+          }
+        }
+      }
+    }
+  }
+}
